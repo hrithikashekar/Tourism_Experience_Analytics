@@ -1,0 +1,16 @@
+table,issue,action,rows_affected
+City,Missing / '-' placeholder city names,Replaced with 'Unknown',9
+Country,Duplicate country name(s): ['Cyprus'],"Kept both ids (different regions); users are re-linked via the id, names harmonised below",2
+User,Missing CityId,Filled with 0 (= 'Unknown' city),4
+User,"Placeholder country ('Asia'/'Europe', RegionId=0)",Kept user's own region/continent (country-level info genuinely unknown),19
+User,Region/Continent inconsistent with country hierarchy,Re-derived from Country -> Region -> Continent,1
+User,CityId does not belong to the user's CountryId,"Kept for descriptive use only; excluded from model features (unreliable, 9k categories)",6044
+Item,AttractionCityId maps to wrong cities (Cameroon/Chad) in City table; address-based check agrees with id grouping for 90% (the remaining ones verified manually),Added Destination (Bali / Malang / Yogyakarta) and AttractionCountry='Indonesia',30
+Transaction,Exact duplicate rows,Dropped,0
+Transaction,Ratings outside 1-5,Would drop (none found),0
+Transaction,Month outside 1-12,Would drop (none found),0
+Transaction,VisitMode = 0 ('-'),Would drop (none found),0
+Transaction,Year & month stored separately,"Combined into VisitDate (YYYY-MM-01), Quarter, Season",52930
+Master,Joined Transaction + User(+geo) + Item(+type),Single consolidated analysis table,52930
+Transaction,Rating outliers (IQR rule),"Retained: 1-5 ordinal scale, all values valid",0
+Updated_Item,"1,668 synthetic attractions ('Main Street', no transactions, text types)",Excluded from modelling; only the 30 real attractions have ratings,1668
