@@ -1,0 +1,17 @@
+{
+ "best_model": "LightGBM",
+ "importance": {
+  "Destination": 0.00019,
+  "Region": 0.00052,
+  "VisitModeName": 0.00427,
+  "VisitMonth": 0.00718,
+  "Continent": 0.00926,
+  "CountryGrp": 0.0098,
+  "Season": 0.01039,
+  "VisitYear": 0.01215,
+  "AttractionType": 0.0154,
+  "AttractionId": 0.14235
+ },
+ "n_train": 42410,
+ "n_test": 10520
+}

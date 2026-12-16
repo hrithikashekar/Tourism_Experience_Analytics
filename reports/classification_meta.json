@@ -1,0 +1,53 @@
+{
+ "best_model": "LightGBM (unweighted)",
+ "importance": {
+  "Region": 0.0001,
+  "Destination": 0.00076,
+  "VisitYear": 0.00256,
+  "Continent": 0.00298,
+  "Season": 0.00392,
+  "VisitMonth": 0.00484,
+  "CountryGrp": 0.01037,
+  "AttractionId": 0.01179,
+  "AttractionType": 0.01482
+ },
+ "classes": [
+  "Business",
+  "Couples",
+  "Family",
+  "Friends",
+  "Solo"
+ ],
+ "top_countries": [
+  "Australia",
+  "United Kingdom",
+  "United States",
+  "Indonesia",
+  "Singapore",
+  "India",
+  "Malaysia",
+  "Canada",
+  "New Zealand",
+  "Netherlands",
+  "China",
+  "Poland",
+  "South Africa",
+  "Germany",
+  "United Arab Emirates",
+  "Georgia",
+  "Thailand",
+  "Philippines",
+  "France",
+  "Belgium",
+  "Spain",
+  "Italy",
+  "Sweden",
+  "Switzerland",
+  "Japan",
+  "Denmark",
+  "Ireland",
+  "Romania",
+  "Finland",
+  "Vietnam"
+ ]
+}

@@ -1,0 +1,7 @@
+Model,Accuracy,Precision_macro,Recall_macro,F1_macro,F1_weighted,LogLoss,fit_seconds
+Baseline (majority class),0.4182,0.0836,0.2,0.1179,0.2466,20.9718,0.2361
+Logistic Regression (balanced),0.3389,0.2855,0.3338,0.2604,0.3628,1.4985,2.9039
+Random Forest (balanced),0.3518,0.2949,0.325,0.2746,0.3792,1.4313,7.0055
+XGBoost (weighted),0.3559,0.2996,0.3467,0.2733,0.3789,1.4642,3.8734
+LightGBM (weighted),0.3559,0.2945,0.331,0.2746,0.3791,1.4524,3.9882
+LightGBM (unweighted),0.4716,0.28,0.2686,0.2494,0.4138,1.2433,4.5355

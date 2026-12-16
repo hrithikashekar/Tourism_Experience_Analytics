@@ -1,0 +1,6 @@
+cluster,n_visits,avg_rating,n_types,n_destinations,share_Couples,share_Family,share_Friends,share_Solo,share_Business,share_beach,share_nature,share_religious,share_waterpark,share_culture,users,Segment
+0,1.094,4.201,1.0,1.0,0.458,0.223,0.212,0.098,0.009,0.0,0.611,0.0,0.0,0.0,11191,Nature & Wildlife Lovers
+1,3.091,4.137,2.299,1.088,0.426,0.266,0.211,0.086,0.01,0.168,0.26,0.137,0.084,0.17,7834,Multi-Activity Repeat Explorers
+2,1.19,4.125,1.0,1.0,0.404,0.252,0.243,0.083,0.019,0.0,0.0,0.735,0.0,1.0,4319,Culture & Heritage Seekers
+3,1.132,4.658,1.027,1.0,0.195,0.639,0.149,0.015,0.003,0.006,0.004,0.0,0.987,0.0,3974,Water-Park Families
+4,1.1,3.862,1.0,1.0,0.464,0.257,0.181,0.081,0.017,1.0,0.0,0.0,0.0,0.0,6212,Beach Seekers

@@ -1,0 +1,384 @@
+{
+  "n_transactions": 52930,
+  "n_users": 33530,
+  "n_attractions": 30,
+  "avg_rating": 4.158,
+  "date_range": [
+    "2013-01-01",
+    "2022-10-01"
+  ],
+  "pct_users_single_visit": 68.3,
+  "matrix_density_pct": 4.5,
+  "top_countries": {
+    "Australia": 8848,
+    "United Kingdom": 4062,
+    "United States": 3799,
+    "Indonesia": 2889,
+    "Singapore": 1815
+  },
+  "users_by_continent": {
+    "Australia & Oceania": 9837,
+    "Asia": 9823,
+    "Europe": 8259,
+    "America": 5018,
+    "Africa": 593
+  },
+  "rating_pct": {
+    "1": 2.4,
+    "2": 3.8,
+    "3": 14.6,
+    "4": 33.9,
+    "5": 45.2
+  },
+  "top_attractions": [
+    {
+      "Attraction": "Sacred Monkey Forest Sanctuary",
+      "count": 13198,
+      "mean": 4.27
+    },
+    {
+      "Attraction": "Waterbom Bali",
+      "count": 6429,
+      "mean": 4.65
+    },
+    {
+      "Attraction": "Tegalalang Rice Terrace",
+      "count": 5815,
+      "mean": 4.16
+    },
+    {
+      "Attraction": "Uluwatu Temple",
+      "count": 3359,
+      "mean": 4.22
+    },
+    {
+      "Attraction": "Tanah Lot Temple",
+      "count": 3352,
+      "mean": 4.19
+    }
+  ],
+  "best_rated": [
+    {
+      "Attraction": "Mount Semeru Volcano",
+      "count": 83,
+      "mean": 4.7
+    },
+    {
+      "Attraction": "Waterbom Bali",
+      "count": 6429,
+      "mean": 4.65
+    },
+    {
+      "Attraction": "Bromo Tengger Semeru National Park",
+      "count": 381,
+      "mean": 4.61
+    }
+  ],
+  "worst_rated": [
+    {
+      "Attraction": "Malang City Square",
+      "count": 64,
+      "mean": 3.58
+    },
+    {
+      "Attraction": "Yogyakarta Palace",
+      "count": 798,
+      "mean": 3.54
+    },
+    {
+      "Attraction": "Kuta Beach - Bali",
+      "count": 2765,
+      "mean": 3.42
+    }
+  ],
+  "type_rating": {
+    "Nature & Wildlife Areas": 4.27,
+    "Beaches": 3.85,
+    "Religious Sites": 4.21,
+    "Water Parks": 4.65,
+    "Points of Interest & Landmarks": 4.13,
+    "Volcanos": 4.1,
+    "Waterfalls": 3.9,
+    "Flea & Street Markets": 3.87,
+    "History Museums": 4.26,
+    "Historic Sites": 3.54,
+    "Ancient Ruins": 4.06,
+    "National Parks": 4.42,
+    "Ballets": 4.18,
+    "Caverns & Caves": 4.5,
+    "Neighborhoods": 4.32,
+    "Speciality Museums": 4.03,
+    "Spas": 4.57
+  },
+  "type_count": {
+    "Nature & Wildlife Areas": 13251,
+    "Beaches": 10917,
+    "Religious Sites": 6711,
+    "Water Parks": 6429,
+    "Points of Interest & Landmarks": 6252,
+    "Volcanos": 2318,
+    "Waterfalls": 2245,
+    "Flea & Street Markets": 1324,
+    "History Museums": 978,
+    "Historic Sites": 798,
+    "Ancient Ruins": 581,
+    "National Parks": 511,
+    "Ballets": 377,
+    "Caverns & Caves": 135,
+    "Neighborhoods": 44,
+    "Speciality Museums": 31,
+    "Spas": 28
+  },
+  "visits_by_year": {
+    "2013": 2983,
+    "2014": 4808,
+    "2015": 8687,
+    "2016": 12823,
+    "2017": 9444,
+    "2018": 7461,
+    "2019": 5913,
+    "2020": 529,
+    "2021": 35,
+    "2022": 247
+  },
+  "rating_by_year": {
+    "2013": 4.167,
+    "2014": 4.178,
+    "2015": 4.21,
+    "2016": 4.172,
+    "2017": 4.077,
+    "2018": 4.066,
+    "2019": 4.252,
+    "2020": 4.297,
+    "2021": 4.543,
+    "2022": 4.344
+  },
+  "peak_months": {
+    "8": 5026,
+    "9": 4917,
+    "7": 4861
+  },
+  "visits_by_destination": {
+    "Bali": 45170,
+    "Yogyakarta": 6931,
+    "Malang": 829
+  },
+  "visit_mode_share": {
+    "Business": 1.2,
+    "Couples": 40.8,
+    "Family": 28.7,
+    "Friends": 20.7,
+    "Solo": 8.5
+  },
+  "mode_by_continent": {
+    "Africa": {
+      "Business": 0.4,
+      "Couples": 49.0,
+      "Family": 22.0,
+      "Friends": 21.4,
+      "Solo": 7.2
+    },
+    "America": {
+      "Business": 1.2,
+      "Couples": 43.5,
+      "Family": 19.1,
+      "Friends": 23.4,
+      "Solo": 12.8
+    },
+    "Asia": {
+      "Business": 2.4,
+      "Couples": 33.3,
+      "Family": 31.2,
+      "Friends": 23.7,
+      "Solo": 9.5
+    },
+    "Australia & Oceania": {
+      "Business": 0.4,
+      "Couples": 37.4,
+      "Family": 39.3,
+      "Friends": 17.5,
+      "Solo": 5.4
+    },
+    "Europe": {
+      "Business": 0.7,
+      "Couples": 51.4,
+      "Family": 20.6,
+      "Friends": 18.9,
+      "Solo": 8.4
+    }
+  },
+  "mode_by_type": {
+    "Ancient Ruins": {
+      "Business": 2.2,
+      "Couples": 35.5,
+      "Family": 26.9,
+      "Friends": 20.5,
+      "Solo": 15.0
+    },
+    "Ballets": {
+      "Business": 3.7,
+      "Couples": 30.8,
+      "Family": 21.2,
+      "Friends": 28.9,
+      "Solo": 15.4
+    },
+    "Beaches": {
+      "Business": 1.4,
+      "Couples": 45.5,
+      "Family": 26.5,
+      "Friends": 18.1,
+      "Solo": 8.6
+    },
+    "Caverns & Caves": {
+      "Business": 3.7,
+      "Couples": 28.1,
+      "Family": 13.3,
+      "Friends": 42.2,
+      "Solo": 12.6
+    },
+    "Flea & Street Markets": {
+      "Business": 4.0,
+      "Couples": 30.9,
+      "Family": 23.4,
+      "Friends": 23.3,
+      "Solo": 18.4
+    },
+    "Historic Sites": {
+      "Business": 2.1,
+      "Couples": 35.2,
+      "Family": 20.9,
+      "Friends": 28.1,
+      "Solo": 13.7
+    },
+    "History Museums": {
+      "Business": 3.7,
+      "Couples": 25.5,
+      "Family": 24.7,
+      "Friends": 32.8,
+      "Solo": 13.3
+    },
+    "National Parks": {
+      "Business": 3.9,
+      "Couples": 16.8,
+      "Family": 27.6,
+      "Friends": 40.3,
+      "Solo": 11.4
+    },
+    "Nature & Wildlife Areas": {
+      "Business": 0.4,
+      "Couples": 48.2,
+      "Family": 23.6,
+      "Friends": 18.6,
+      "Solo": 9.1
+    },
+    "Neighborhoods": {
+      "Business": 2.3,
+      "Couples": 27.3,
+      "Family": 13.6,
+      "Friends": 29.5,
+      "Solo": 27.3
+    },
+    "Points of Interest & Landmarks": {
+      "Business": 0.7,
+      "Couples": 46.5,
+      "Family": 20.8,
+      "Friends": 21.7,
+      "Solo": 10.3
+    },
+    "Religious Sites": {
+      "Business": 1.1,
+      "Couples": 44.6,
+      "Family": 25.4,
+      "Friends": 21.8,
+      "Solo": 7.1
+    },
+    "Spas": {
+      "Business": 0.0,
+      "Couples": 28.6,
+      "Family": 7.1,
+      "Friends": 21.4,
+      "Solo": 42.9
+    },
+    "Speciality Museums": {
+      "Business": 3.2,
+      "Couples": 16.1,
+      "Family": 29.0,
+      "Friends": 41.9,
+      "Solo": 9.7
+    },
+    "Volcanos": {
+      "Business": 3.9,
+      "Couples": 22.3,
+      "Family": 26.5,
+      "Friends": 35.3,
+      "Solo": 11.9
+    },
+    "Water Parks": {
+      "Business": 0.3,
+      "Couples": 21.1,
+      "Family": 61.3,
+      "Friends": 15.6,
+      "Solo": 1.7
+    },
+    "Waterfalls": {
+      "Business": 0.8,
+      "Couples": 48.2,
+      "Family": 22.5,
+      "Friends": 21.8,
+      "Solo": 6.6
+    }
+  },
+  "rating_by_visit_mode": {
+    "Business": 4.313,
+    "Couples": 4.117,
+    "Family": 4.219,
+    "Friends": 4.174,
+    "Solo": 4.088
+  },
+  "rating_by_continent": {
+    "Africa": 4.088,
+    "America": 4.163,
+    "Asia": 4.156,
+    "Australia & Oceania": 4.212,
+    "Europe": 4.1
+  },
+  "corr_rating": {
+    "VisitYear": 0.01,
+    "VisitMonth": 0.013,
+    "VisitModeId": 0.008,
+    "ContinentId": -0.007,
+    "RegionId": -0.008,
+    "CountryId": -0.011,
+    "AttractionTypeId": 0.155,
+    "AttrAvgRating": 0.275,
+    "AttrPopularity": 0.16
+  },
+  "power_users_gt_iqr": 1879,
+  "max_visits_user": 59,
+  "tests": {
+    "chi2_continent_vs_visitmode": {
+      "chi2": 2697.2,
+      "p": 0.0,
+      "dof": 16,
+      "cramers_v": 0.113
+    },
+    "chi2_attrtype_vs_visitmode": {
+      "chi2": 5978.5,
+      "p": 0.0,
+      "dof": 64,
+      "cramers_v": 0.168
+    },
+    "kruskal_rating_by_visitmode": {
+      "H": 133.3,
+      "p": 7.624050904158998e-28
+    },
+    "kruskal_rating_by_attrtype": {
+      "H": 3772.2,
+      "p": 0.0
+    },
+    "kruskal_rating_by_continent": {
+      "H": 124.4,
+      "p": 6.017607006070867e-26
+    }
+  }
+}
