@@ -1,0 +1,14 @@
+VisitModeName,AttractionType,visits,avg_rating
+Business,Beaches,153,4.15
+Couples,Water Parks,1359,4.67
+Couples,Nature & Wildlife Areas,6391,4.3
+Couples,History Museums,249,4.21
+Family,Water Parks,3942,4.65
+Family,National Parks,141,4.36
+Family,History Museums,242,4.22
+Friends,Water Parks,1000,4.62
+Friends,National Parks,206,4.45
+Friends,History Museums,321,4.34
+Solo,Water Parks,107,4.63
+Solo,Religious Sites,474,4.22
+Solo,Nature & Wildlife Areas,1209,4.21
